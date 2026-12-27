@@ -1,0 +1,39 @@
+{
+  "problem": "Classical Regular (9, 11)-Cage n(9, 11)",
+  "k": 9,
+  "girth": 11,
+  "n": 74368,
+  "edges_count": 334656,
+  "prev_best_bound": 74752,
+  "prev_ref": "Araujo-Pardo 2010 (Discrete Math 310:1622-1626); Exoo & Jajcay Dynamic Cage Survey DS16 rec(9;11)=74752 (untouched by EJC 2026, Taghiyev Nov-11-2026 [T26], and Quantavane Nov-15-2026 [C26])",
+  "moore_lower_bound": 37449,
+  "improvement_vertices": 384,
+  "connected": true,
+  "deg_hist": {
+    "9": 74368
+  },
+  "exact_girth_verified_all_74368_vertices": 11,
+  "c11_witness": [
+    264,
+    39624,
+    624,
+    592,
+    41280,
+    448,
+    41283,
+    16354,
+    45565,
+    7806,
+    39625
+  ],
+  "edges_sha256": "3f690f34b6f87145ba17199c6b13b72023236c7706eea7d4e3d58c3642b71e42",
+  "method": "split_cayley_GH88_74898v_vball530_464xK8_cadical195",
+  "formula": "q^2(2q^3 + 2q^2 + q + 2) at q=8 (pure-kernel Lean 4.36.0 proven in gh_even_q_excision_and_k3_g11_n112_cert.lean)",
+  "artifacts": {
+    "edges_gz": "WORLD_RECORD_reg_cage_k9_g11_n74368_beats_74752.edges.txt.gz",
+    "sparse6": "WORLD_RECORD_reg_cage_k9_g11_n74368_beats_74752.s6",
+    "builder_cpp": "gh88_k9_g11_builder.cpp",
+    "independent_c99_verifier": "independent_c99_verifier.c"
+  },
+  "timestamp": "2026-12-27T00:19:43Z"
+}

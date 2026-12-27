@@ -1,0 +1,32 @@
+{
+  "record": "n(11, 11) <= 318918",
+  "k": 11,
+  "g": 11,
+  "order": 318918,
+  "num_edges": 1754049,
+  "previous_best_published": 319440,
+  "delta": -522,
+  "previous_reference": "Araujo-Pardo, Balbuena & Heger (2010), Thm 2.1: (11,12)-subgraph of GH(11,11) of order 2*11^3*(11^2-1)=319,440 (HoG (11,11) cell blank as of 2026-12-26)",
+  "construction": "Exact 319,440v 11-regular girth-12 Araujo-Pardo-Balbuena-Heger subgraph ABH(11) of Split Cayley H(11) (dist(u,v)=3, {(du==6&dv==5)||(du==5&dv==6)}), minus 4-branch depth-3 vertex ball vball_522 (drop=1+11+110+4*100=522 -> 4,700 stubs in 470 disjoint even K_10 cliques, 21,150 intra-K_10 legal chords, 1,254,142 conflict clauses), closed by exact 2,350-edge CaDiCaL 1.9.5 matching (45.71s).",
+  "explicit_C11_witness": [
+    1307,
+    163528,
+    28559,
+    192018,
+    8799,
+    192017,
+    61526,
+    213793,
+    130442,
+    201258,
+    146268
+  ],
+  "verification": "Dual C++20/Python + standalone zero-shared-code pure-C99 OpenMP all-318,918-vertices exact-girth BFS PASS (271s: simple, connected, exact 11-regular, exact girth == 11) + NetworkX sparse6 round-trip PASS",
+  "edges_sha256": "5cf0566a5b5f53ec56a33e8131aa75d74d0dee0133f296eb938321f9478b457c",
+  "sparse6_sha256": "f4b93c91336490cba4ff860353781f1b5bd6b4e4e804e7ef09d8288e648b35be",
+  "files": {
+    "sparse6": "WORLD_RECORD_reg_cage_k11_g11_n318918_beats_319440.s6",
+    "edges_gz": "WORLD_RECORD_reg_cage_k11_g11_n318918_beats_319440.edges.txt.gz"
+  },
+  "timestamp_utc": "2026-12-27T01:12:40Z"
+}

@@ -1,0 +1,32 @@
+{
+  "record": "n(10, 11) <= 132782",
+  "k": 10,
+  "g": 11,
+  "order": 132782,
+  "num_edges": 663910,
+  "previous_best_published": 132811,
+  "delta_vs_gh": -78,
+  "previous_reference": "Improves our own Turn-90 record n(10,11)<=132,811 by -29 vertices (-78 below Benson 1966 GH(9,9)=132,860 over GF(9); live Dec-26-2026 HoG (10,11) cell blank)",
+  "construction": "First-principles Split Cayley H(9) over GF(9)=F_3[i]/(i^2+1) (132,860v, exact 10-reg, g=12) minus a size-78 clique in the (line, K_10-perfect-matching) compatibility graph of the exact 730-line Hermitian spread Q^-(5,9) (945 matchings/line, 780 deg-1 stubs closed by 390 exact intra-line matching edges; zero SAT needed, 29.77s local-search clique).",
+  "explicit_C11_witness": [
+    3211,
+    119763,
+    335,
+    119754,
+    7676,
+    68302,
+    1168,
+    68301,
+    31504,
+    128945,
+    6612
+  ],
+  "verification": "Dual C++20/Python + standalone zero-shared-code pure-C99 OpenMP all-132782-vertices exact-girth BFS PASS (simple, connected, exact 10-regular, exact girth == 11) + NetworkX sparse6 round-trip PASS",
+  "edges_sha256": "6b9648265c9491d0dd4641886c65ee4b5397284d19f3844440516225b92403c2",
+  "sparse6_sha256": "db5a765faf8f839e18c0596686428e32511a54c6ab960077bae3ec1b69b3e139",
+  "files": {
+    "sparse6": "WORLD_RECORD_reg_cage_k10_g11_n132782_beats_132811.s6",
+    "edges_gz": "WORLD_RECORD_reg_cage_k10_g11_n132782_beats_132811.edges.txt.gz"
+  },
+  "timestamp_utc": "2026-12-27T02:15:29Z"
+}

@@ -1,0 +1,30 @@
+{
+  "problem": "Regular Cage n(19, 10) (LIVE Dec 27 2026 leapsinbounds.org)",
+  "k": 19,
+  "g": 10,
+  "q": 19,
+  "base_geometry": "Hashimoto H_1(19) on Q(6, 19): a^2+be+cf+dg=0, S={e=0,f=a}, H={a+c+2f=0}",
+  "base_order": 4910322,
+  "deleted_vertices": 6878,
+  "deleted_breakdown": {
+    "L1_pts_on_c": 19,
+    "L2_lines": 361,
+    "L3_depth3_pts": 6498
+  },
+  "center_line_c": [
+    "(0, 1, 0, 0, 0, 0, 2)",
+    "(1, 0, 2, 0, 0, 9, 0)"
+  ],
+  "new_upper_bound": 4903444,
+  "prev_live_dec27_2026_ub": 4910320,
+  "improvement_vertices": 6876,
+  "method": "Full B_3(c) excision on Hashimoto H_1(19) + arbitrary perfect matchings on 18 surviving lines at each of 6,498 depth-3 points (exact girth >= 10 by dist_{B_3} <= 8 => dist_{H_1\\B_3} >= 4; exact girth == 10 witnessed explicitly)",
+  "zero_trust_pg6_19_verify": {
+    "L1_deg_19": "19/19 PASS",
+    "L2_deg_19_distinct": "361/361 PASS",
+    "L3_deg_19_distinct": "6498/6498 PASS",
+    "S4_boundary_lines_distinct": "116964/116964 PASS",
+    "explicit_C10_witness": "xA(t=2) --new-- xB(t=3) - (1, 7, 12, 9, 11, 2, 14) - M_B - (1, 9, 0, 1, 18, 4, 8) - x'B(s=18) --new-- x'A(s=17) - (1, 9, 1, 10, 9, 16, 13) - M_A - (1, 11, 15, 6, 1, 17, 3) - xA"
+  },
+  "timestamp": "2026-12-27T05:33:46Z"
+}

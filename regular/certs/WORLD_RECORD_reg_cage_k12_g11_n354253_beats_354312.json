@@ -1,0 +1,32 @@
+{
+  "record": "n(12, 11) <= 354253",
+  "k": 12,
+  "g": 11,
+  "order": 354253,
+  "num_edges": 2125518,
+  "previous_best_published": 354312,
+  "delta": -59,
+  "previous_reference": "Benson (1966) (12,12)-cage GH(11,11) of order 2(11+1)(11^4+11^2+1)=354,312 (HoG (12,11) cell blank; EJC Aug-2026 2511.07247v3 stopped at k=6; Taghiyev [T26] none)",
+  "construction": "First-principles Split Cayley H(11) (354,312v, exact 12-regular, girth 12) with antipodal geodesic interval excision I(u,v) minus 3 vertices of M=N_3(u,v) (drop=5q+4=59), closed by exact 288-edge CaDiCaL 1.9.5 f-factor (0.037s).",
+  "explicit_C11_witness": [
+    120,
+    129,
+    178792,
+    16210,
+    194533,
+    1450,
+    194534,
+    89427,
+    247384,
+    26631,
+    178701
+  ],
+  "verification": "Dual C++20/Python + standalone zero-shared-code pure-C99 OpenMP all-354,253-vertices exact-girth BFS PASS (485s: simple, connected, exact 12-regular, exact girth == 11) + NetworkX sparse6 round-trip PASS",
+  "edges_sha256": "feb7d7abe772349183e5d24ec80042c88ee4738ea1b78344db9e957ac32a9f3b",
+  "sparse6_sha256": "d274053e0911b62af0695384dd4efdc7f867c184d86c284719f97a5948339486",
+  "files": {
+    "sparse6": "WORLD_RECORD_reg_cage_k12_g11_n354253_beats_354312.s6",
+    "edges_gz": "WORLD_RECORD_reg_cage_k12_g11_n354253_beats_354312.edges.txt.gz"
+  },
+  "timestamp_utc": "2026-12-27T00:46:53Z"
+}

@@ -1,0 +1,21 @@
+{
+  "problem": "Regular Cage n(15, 11) (LIVE Dec 27 2026 leapsinbounds.org)",
+  "k": 15,
+  "g": 11,
+  "q": 16,
+  "base_geometry": "Exact ABH2010 Thm 4 graph G_{15,12} in H(16) on Q(6,16) (1,958,400v, 100% exact 15-reg, girth 12; canonical 57,600-edge T_225-invariant matching deleted) with free Z_5 < T_225 < G_2(16)",
+  "base_order": 1958400,
+  "deleted_edge_orbits": 2,
+  "deleted_vertices": 20,
+  "group_order": 5,
+  "new_upper_bound": 1958380,
+  "prev_live_dec27_2026_ub": 1958398,
+  "improvement_vertices": 18,
+  "method": "strike_g15_12_g11_wr8 (Z_5-equivariant girth-11 edge-orbit excision on exact G_{15,12}!)",
+  "zero_trust_exact_local_to_global_verify": "100% of all 1958380 surviving vertices exact 15-reg & simple; ALL 28 newly added base chord endpoints verified girth >= 11 (max_check=10) via 3.9MB L3-resident FastVBuf16 OpenMP BFS (100% global proof since G_{15,12} subset H(16) has girth 12!) + explicit witness_g=11",
+  "excision_ops_spec": [
+    "63518 1358091 1649234 1399957 1076285 1150919 1216353 1745226 1135170 1578202 1499936 1796537 1699679 1906718 1487668 1899048 134295 822344 225549 479515 280804 744512 354796 873985 425637 646003 546258 931401 594330 677737",
+    "225624 1891013 1080180 1341328 1617460 1454471 1265224 1914902 1699677 1185110 1404874 1126866 1029636 1522647 1838082 1220385 54423 343922 398063 286470 858685 925085 111459 572561 743604 171358 456120 800832 628364 686857"
+  ],
+  "timestamp": "2026-12-27T12:30:48Z"
+}

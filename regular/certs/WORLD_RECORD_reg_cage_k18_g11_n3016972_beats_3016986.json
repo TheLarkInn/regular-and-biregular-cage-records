@@ -1,0 +1,38 @@
+{
+  "record_type": "classical_regular_cage",
+  "k": 18,
+  "g": 11,
+  "n": 3016972,
+  "num_edges": 27152748,
+  "previous_live_leapsinbounds": 3016986,
+  "previous_live_ref": "calderaprime, leapsinbounds.org cage-18-11-upper-3016986 (2026-12-23, 210 lines)",
+  "delta_vs_live": -14,
+  "parent_graph": "Split Cayley generalized hexagon H(17) (3,017,196 vertices, 18-regular, girth 12)",
+  "excised_lines": 224,
+  "method": "Exact 3-class disjoint periodic difference partition on Hermitian spread Q^-(5,17) (L=4,914, Z_18 coords with 0/24,142,482 bad pairs): P=9 [1,2,3,6,9] (119 lines) + P=6 [4,5,8] (78 lines) + P=2 [7] (27 lines) via FastWClq",
+  "verification": {
+    "status": "PURE_C99_G11_VERIFY_PASS (82.83s, simple, exact 18-regular, connected 3016972/3016972, base H(17)\\chords verified bipartite, exact depth-5 girth>=11 from ALL 4,032 endpoints of all 2,016 new chords + verified C11)",
+    "exact_girth": 11,
+    "verified_c11_witness": [
+      495,
+      1664456,
+      22408,
+      1717131,
+      242299,
+      137969,
+      2162167,
+      982802,
+      1935949,
+      137871,
+      1664439
+    ],
+    "nauty_sparse6_roundtrip": "EXACT_C99_S6_ROUNDTRIP_PASS"
+  },
+  "artifacts": {
+    "sparse6": "WORLD_RECORD_reg_cage_k18_g11_n3016972_beats_3016986.s6",
+    "sha256_sparse6": "fa3480357877dd8ff4fbc564d04acd02653a3925b96f7d303b3236bf952341c0",
+    "edges_gz": "WORLD_RECORD_reg_cage_k18_g11_n3016972_beats_3016986.edges.txt.gz",
+    "sha256_edges_gz": "9fe88143e4af1ddb5001a5dc421d53275061195110c22c757fff06b150dc16ca"
+  },
+  "timestamp_utc": "2026-12-27T11:50:22Z"
+}

@@ -1,0 +1,19 @@
+{
+  "problem": "Regular Cage n(17, 10) (LIVE Dec 27 2026 leapsinbounds.org)",
+  "k": 17,
+  "g": 10,
+  "q": 16,
+  "base_geometry": "H(16) on Q(6,16) quotiented by FREE order-241 Singer cycle T in SU(3,16) < G_2(16)",
+  "base_order": 2236962,
+  "deleted_edge_orbits": 26,
+  "deleted_vertices": 12532,
+  "surviving_orbits": 9230,
+  "group_order": 241,
+  "new_upper_bound": 2224430,
+  "prev_live_dec27_2026_ub": 2232320,
+  "improvement_vertices": 7890,
+  "method": "ae_quotient_g10_Z241_edge_orbit_excision (round 2)",
+  "zero_trust_all_9230_orbits_bfs_verify": "vrc=0, EXACT_ALL_ORBITS_GIRTH=10 (all 9,230 surviving orbits = all 2,224,430 vertices verified, 258.36s)",
+  "qgraph_file": "h16_z241_g10_out2.qgraph",
+  "timestamp": "2026-12-27T06:14:19Z"
+}

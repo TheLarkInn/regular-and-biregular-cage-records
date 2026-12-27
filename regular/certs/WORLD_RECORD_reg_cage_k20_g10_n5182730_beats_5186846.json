@@ -1,0 +1,42 @@
+{
+  "record_type": "classical_regular_cage",
+  "k": 20,
+  "g": 10,
+  "n": 5182730,
+  "num_edges": 51827300,
+  "previous_live_leapsinbounds_dec26": 5186846,
+  "delta_vs_live_dec26_leapsinbounds": -4116,
+  "delta_vs_prev_best": -4116,
+  "parent_graph": "H(19) (5,227,320v, SU(3,19) Z_343)",
+  "free_automorphism_group": "Z_343",
+  "excised_orbits": 130,
+  "excised_vertices": 44590,
+  "method": "1,500x Exact 9-Cycle Chord-Triangle Theorem on Voltage-Quotient H(q)/Z_m (SL(3,q) & SU(3,q) <= G_2(q)) + Tabu O(1) who_xor UNDO1-ADD2 & UNDO2-ADD3 Local Search",
+  "verification": {
+    "status": "PURE_C99_AUT_VERIFY_PASS (309.36s, 100% of 51,827,300 edges Z_343 verified + ALL 15,110 orbit reps)",
+    "simple": true,
+    "exact_regular": 20,
+    "connected": "5182730/5182730",
+    "exact_girth": 10,
+    "verified_c10_witness": [
+      2035221,
+      2666064,
+      3012,
+      2614003,
+      0,
+      2613660,
+      4459,
+      72239,
+      3675454,
+      1688366
+    ],
+    "nauty_sparse6_roundtrip": "EXACT_C99_S6_ROUNDTRIP_PASS"
+  },
+  "artifacts": {
+    "sparse6": "WORLD_RECORD_reg_cage_k20_g10_n5182730_beats_5186846.s6",
+    "sha256_sparse6": "e9092c344c296cf1796ff079428fb009aacba403b6040f4152b1a3009a67a286",
+    "edges_gz": "WORLD_RECORD_reg_cage_k20_g10_n5182730_beats_5186846.edges.txt.gz",
+    "sha256_edges_gz": "bc0ea7140ba28a8036c89218f955a8abc8bbd2622ebb40709a480040d59b2681"
+  },
+  "timestamp_utc": "2026-12-27T10:50:38Z"
+}

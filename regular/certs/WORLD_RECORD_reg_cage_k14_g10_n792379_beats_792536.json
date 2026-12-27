@@ -1,0 +1,42 @@
+{
+  "record_type": "classical_regular_cage",
+  "k": 14,
+  "g": 10,
+  "n": 792379,
+  "num_edges": 5546653,
+  "previous_live_leapsinbounds_dec26": 793478,
+  "delta_vs_live_dec26_leapsinbounds": -1099,
+  "delta_vs_prev_best": -157,
+  "parent_graph": "H(13) (804,468v, SU(3,13) Z_157)",
+  "free_automorphism_group": "Z_157",
+  "excised_orbits": 77,
+  "excised_vertices": 12089,
+  "method": "Basin-Hopping (3..6-drop perturbation) 1,500x Exact 9-Cycle Chord-Triangle Theorem on Voltage-Quotient H(q)/Z_m + Tabu O(1) who_xor UNDO1-ADD2 & UNDO2-ADD3",
+  "verification": {
+    "status": "PURE_C99_AUT_VERIFY_PASS (16.37s, 100% of 5,546,653 edges Z_157 verified + ALL 5,047 orbit reps)",
+    "simple": true,
+    "exact_regular": 14,
+    "connected": "792379/792379",
+    "exact_girth": 10,
+    "verified_c10_witness": [
+      233928,
+      404275,
+      157,
+      402234,
+      0,
+      12246,
+      503281,
+      397968,
+      27938,
+      530747
+    ],
+    "nauty_sparse6_roundtrip": "EXACT_C99_S6_ROUNDTRIP_PASS"
+  },
+  "artifacts": {
+    "sparse6": "WORLD_RECORD_reg_cage_k14_g10_n792379_beats_792536.s6",
+    "sha256_sparse6": "395091cc4514fd81741d443ad5f73b58d26db7729ada281c7a4c810cfc012058",
+    "edges_gz": "WORLD_RECORD_reg_cage_k14_g10_n792379_beats_792536.edges.txt.gz",
+    "sha256_edges_gz": "75b5162c3d687d66b191a236d7e95cb3dc3bda9dd1c27145632672677390f777"
+  },
+  "timestamp_utc": "2026-12-27T12:11:15Z"
+}

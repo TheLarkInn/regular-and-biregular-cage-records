@@ -1,0 +1,31 @@
+{
+  "record": "n(7, 10) <= 28896",
+  "k": 7,
+  "g": 10,
+  "order": 28896,
+  "num_edges": 101136,
+  "previous_best_published": 30940,
+  "delta": -2044,
+  "previous_reference": "Quantavane (Nov 15, 2026) n(7,10)<=30,940 (https://quantavane.com/achievements/cages/cage-7-10/; live HoG (7,10) cell blank)",
+  "construction": "Bipartite Cayley graph BipCay(PGL(2,7) x C_43; {0, g1..g6}) (order 2*336*43=28,896, exact 7-regular, bipartite, exact girth 10) discovered in 0.98s via 8-replica Parallel Tempering with Non-Abelian x Sidon-Cyclic coordinate moves (also independently verified 29,904 in PSL(2,7)xC_89 and 30,360 in PSL(2,11)xC_23).",
+  "explicit_shortest_cycle_witness": [
+    0,
+    19819,
+    843,
+    15291,
+    61,
+    19080,
+    11716,
+    26332,
+    6024,
+    14448
+  ],
+  "verification": "Dual C++20/Python + standalone zero-shared-code pure-C99 OpenMP all-28896-vertices exact-girth BFS PASS (simple, connected, exact 7-regular, exact girth == 10) + NetworkX sparse6 round-trip PASS",
+  "edges_sha256": "057bae2ece4af5df12139701bd1b74bd8bd9e1b5e641c2085f3c2863b4aad6c3",
+  "sparse6_sha256": "b53f5462b37eb47cae5ffffb599eb2644ce00592c70b6567257e6ca1db225454",
+  "files": {
+    "sparse6": "WORLD_RECORD_reg_cage_k7_g10_n28896_beats_30940.s6",
+    "edges_gz": "WORLD_RECORD_reg_cage_k7_g10_n28896_beats_30940.edges.txt.gz"
+  },
+  "timestamp_utc": "2026-12-27T03:22:04Z"
+}

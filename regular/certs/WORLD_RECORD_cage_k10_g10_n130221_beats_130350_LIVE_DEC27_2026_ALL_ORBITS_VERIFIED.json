@@ -1,0 +1,19 @@
+{
+  "problem": "Regular Cage n(10, 10) (LIVE Dec 27 2026 leapsinbounds.org)",
+  "k": 10,
+  "g": 10,
+  "q": 9,
+  "base_geometry": "H(9) on Q(6,9) quotiented by FREE order-91 Singer cycle T in SL(3,9) < G_2(9) (1,460 orbits)",
+  "base_order": 132860,
+  "deleted_vertex_orbits": 29,
+  "deleted_vertices": 2639,
+  "group_order": 91,
+  "surviving_orbits": 1431,
+  "new_upper_bound": 130221,
+  "prev_live_dec27_2026_ub": 130350,
+  "improvement_vertices": 129,
+  "method": "ae_quotient_tabu_v2 Z_91 (parallel-orbit enabled + fast 1->2 swaps)",
+  "zero_trust_all_1431_orbits_bfs_verify": "vrc=0, ALL 1,431 surviving orbits (= ALL 130,221 vertices) exact 10-reg, simple, wit_g=10 (1.07s)",
+  "qgraph_file": "t37_h9_w1.qgraph",
+  "timestamp": "2026-12-27T06:41:10Z"
+}

@@ -1,0 +1,32 @@
+{
+  "record": "n(10, 11) <= 132811",
+  "k": 10,
+  "g": 11,
+  "order": 132811,
+  "num_edges": 664055,
+  "previous_best_published": 132860,
+  "delta": -49,
+  "previous_reference": "Benson (1966) (10,12)-cage GH(9,9) over GF(9) of order 2(9+1)(9^4+9^2+1)=132,860 (HoG (10,11) cell blank; EJC Aug-2026 stopped at k=6; Taghiyev [T26] none)",
+  "construction": "First-principles Split Cayley H(9) over GF(9)=F_3[i]/(i^2+1) (132,860v, exact 10-regular, girth 12) with antipodal geodesic interval excision I(u,v) minus 3 vertices of M=N_3(u,v) (drop=5q+4=49), closed by exact 191-edge CaDiCaL 1.9.5 f-factor (0.017s); rm_M=0,1,2 proved UNSAT.",
+  "explicit_C11_witness": [
+    80,
+    83,
+    67318,
+    7934,
+    74554,
+    815,
+    74555,
+    47324,
+    86680,
+    9730,
+    67293
+  ],
+  "verification": "Dual C++20/Python + standalone zero-shared-code pure-C99 OpenMP all-N-vertices exact-girth BFS PASS (simple, connected, exact k-regular, exact girth == 11) + NetworkX sparse6 round-trip PASS",
+  "edges_sha256": "3b2f9d8706342bac3a60c8f50e18873f8c51ee7615aa6cffab0fb346e148bf0d",
+  "sparse6_sha256": "4ce6df9da11fce5be8b872dc6c683047d6268b3099b414d7ad5673be001c44f7",
+  "files": {
+    "sparse6": "WORLD_RECORD_reg_cage_k10_g11_n132811_beats_132860.s6",
+    "edges_gz": "WORLD_RECORD_reg_cage_k10_g11_n132811_beats_132860.edges.txt.gz"
+  },
+  "timestamp_utc": "2026-12-27T00:36:24Z"
+}

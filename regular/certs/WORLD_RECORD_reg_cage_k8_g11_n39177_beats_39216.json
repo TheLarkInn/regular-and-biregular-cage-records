@@ -1,0 +1,32 @@
+{
+  "record": "n(8, 11) <= 39177",
+  "k": 8,
+  "g": 11,
+  "order": 39177,
+  "num_edges": 156708,
+  "previous_best_published": 39216,
+  "delta": -39,
+  "previous_reference": "Benson (1966) (8,12)-cage GH(7,7) of order 2(7+1)(7^4+7^2+1)=39,216 (HoG (8,11) cell blank; EJC Aug-2026 2511.07247v3 stopped at k=6; Taghiyev [T26] Nov-2026 none)",
+  "construction": "First-principles Split Cayley H(7) (39,216v, exact 8-regular, girth 12) with antipodal geodesic interval excision I(u,v) minus 3 vertices of M=N_3(u,v) (drop=5q+4=39), closed by exact 114-edge CaDiCaL 1.9.5 f-factor (0.005s); rm_M=0,1,2 proved UNSAT.",
+  "explicit_C11_witness": [
+    48,
+    53,
+    20060,
+    2838,
+    22713,
+    390,
+    22714,
+    10049,
+    37815,
+    4123,
+    20026
+  ],
+  "verification": "Dual C++20/Python + standalone zero-shared-code pure-C99 OpenMP all-N-vertices exact-girth BFS PASS (simple, connected, exact k-regular, exact girth == 11) + NetworkX sparse6 round-trip PASS",
+  "edges_sha256": "e4d9ab0a32cb4dcda69028c72e6c7c77611017183fe62430e3fbd50248d1beab",
+  "sparse6_sha256": "601ee1e77c2a8e3d22cb1a8e06d6103fbe1860a9ff7c788d53b1aaa9c58b7e72",
+  "files": {
+    "sparse6": "WORLD_RECORD_reg_cage_k8_g11_n39177_beats_39216.s6",
+    "edges_gz": "WORLD_RECORD_reg_cage_k8_g11_n39177_beats_39216.edges.txt.gz"
+  },
+  "timestamp_utc": "2026-12-27T00:35:52Z"
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "Regular Cage n(10, 10) (LIVE Dec 27 2026 leapsinbounds.org)",
+  "k": 10,
+  "g": 10,
+  "q": 9,
+  "base_geometry": "Split Cayley Hexagon H(9) on Q(6,9) (132,860v) quotiented by 100% FREE Singer Z_91 < SL(3,9) < G_2(9) (1,460 orbits)",
+  "base_order": 132860,
+  "deleted_vertex_orbits": 34,
+  "deleted_vertices": 3094,
+  "group_order": 91,
+  "new_upper_bound": 129766,
+  "prev_live_dec27_2026_ub": 130350,
+  "improvement_vertices": 584,
+  "method": "ae_euler_multi (BREAKTHROUGH Eulerian subgraph excision: 5 quotient C_4s + 1 double-edge + 12 singletons = 34 Z_91 orbits!)",
+  "zero_trust_all_orbits_omp_bfs_verify": "100% of all 1426 surviving Z_91 orbits (129766v) exact 10-reg & simple; ALL 1426 orbits verified girth == 10 (vrc=0, wit_g=10)",
+  "timestamp": "2026-12-27T10:33:33Z"
+}

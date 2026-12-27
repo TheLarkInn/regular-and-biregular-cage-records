@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these verified certificates, constructions, or manuscripts, please cite this repository."
+title: "Verified Regular and Biregular Cage Improved Bounds: 13 Live Regular Cages (g = 10, 11) and 154 Biregular Cages (g = 5..12)"
+type: software
+authors:
+  - family-names: "Larkin"
+    given-names: "Sean"
+    alias: "TheLarkInn"
+date-released: "2026-12-27"
+version: "1.0.0"
+repository-code: "https://github.com/TheLarkInn/regular-and-biregular-cage-records"
+license: "CC0-1.0"
+abstract: "13 verified leapsinbounds.org regular cage upper bounds (g = 10, 11; k = 10..20) and 154 distinct verified biregular cage upper bounds (150 AMC 2026 / arXiv:2411.17351v2 + 4 arXiv:2508.05562v2 Table 3), with exact generator certificates, nauty .s6/.g6 witnesses, and independent C++20/C99 zero-trust verifiers."
+keywords:
+  - "cages"
+  - "biregular cages"
+  - "extremal graph theory"
+  - "generalized hexagons"
+  - "girth"

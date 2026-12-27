@@ -1,0 +1,32 @@
+{
+  "record": "n(7, 11) <= 32770",
+  "k": 7,
+  "g": 11,
+  "order": 32770,
+  "num_edges": 114695,
+  "previous_best_published": 32928,
+  "delta": -158,
+  "previous_reference": "Araujo-Pardo, Balbuena & Heger (2010), Thm 2.1: (7,12)-subgraph of GH(7,7) of order 2*7^3*(7^2-1)=32,928 (HoG (7,11) cell blank as of 2026-12-26)",
+  "construction": "Exact 32,928v 7-regular girth-12 Araujo-Pardo-Balbuena-Heger subgraph of Split Cayley H(7) (dist(u,v)=3, {(du==6&dv==5)||(du==5&dv==6)}), minus 3-branch depth-3 vertex ball vball_158 (drop=4q^2-6q+4=158 -> 792 stubs in 132 disjoint even K_6 cliques), closed by exact 396-edge CaDiCaL 1.9.5 matching (1.490s); drop=164..266 proved UNSAT.",
+  "explicit_C11_witness": [
+    286,
+    14351,
+    20755,
+    3467,
+    16843,
+    600,
+    16841,
+    6854,
+    18106,
+    4346,
+    19443
+  ],
+  "verification": "Dual C++20/Python + standalone zero-shared-code pure-C99 OpenMP all-N-vertices exact-girth BFS PASS (simple, connected, exact k-regular, exact girth == 11) + NetworkX sparse6 round-trip PASS",
+  "edges_sha256": "a3669b08204d11bad8458e3184cdc4d363d174656c1481eef2d7a49fc5190ad1",
+  "sparse6_sha256": "cc094401f307f570205c37625b40734453c9b9eaddd7d7901185935f01e69356",
+  "files": {
+    "sparse6": "WORLD_RECORD_reg_cage_k7_g11_n32770_beats_32928.s6",
+    "edges_gz": "WORLD_RECORD_reg_cage_k7_g11_n32770_beats_32928.edges.txt.gz"
+  },
+  "timestamp_utc": "2026-12-27T00:35:45Z"
+}

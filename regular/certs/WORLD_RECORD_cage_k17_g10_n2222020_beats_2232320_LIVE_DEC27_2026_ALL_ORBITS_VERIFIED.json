@@ -1,0 +1,17 @@
+{
+  "problem": "Regular Cage n(17, 10) (LIVE Dec 27 2026 leapsinbounds.org)",
+  "k": 17,
+  "g": 10,
+  "q": 16,
+  "base_geometry": "Split Cayley Hexagon H(16) on Q(6,16) (2,236,962v) quotiented by 100% FREE Singer cyclic group Z_241 < SU(3,16) < G_2(16) (9,282 orbits)",
+  "base_order": 2236962,
+  "deleted_edge_orbits": 31,
+  "deleted_vertices": 14942,
+  "group_order": 241,
+  "new_upper_bound": 2222020,
+  "prev_live_dec27_2026_ub": 2232320,
+  "improvement_vertices": 10300,
+  "method": "ae_quotient_g10_omp (2-stage 8-thread OpenMP endpoint check + reversible (1->2) edge-orbit swaps on H(16)/Z_241)",
+  "zero_trust_all_orbits_omp_bfs_verify": "100% of all 9220 surviving Z_241 orbits (2222020v) exact 17-reg & simple; ALL 9220 orbits verified girth >= 10 via 8-core OpenMP BFS + explicit witness_g=10",
+  "timestamp": "2026-12-27T07:56:16Z"
+}

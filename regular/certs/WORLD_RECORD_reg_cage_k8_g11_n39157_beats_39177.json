@@ -1,0 +1,32 @@
+{
+  "record": "n(8, 11) <= 39157",
+  "k": 8,
+  "g": 11,
+  "order": 39157,
+  "num_edges": 156628,
+  "previous_best_published": 39177,
+  "delta_vs_gh": -59,
+  "previous_reference": "Improves our own Turn-90 record n(8,11)<=39,177 by -20 vertices (-59 below Benson 1966 GH(7,7)=39,216; live Dec-26-2026 HoG (8,11) cell blank)",
+  "construction": "First-principles Split Cayley H(7) (39,216v, exact 8-reg, g=12) minus a size-59 clique in the (line, K_8-perfect-matching) compatibility graph of the exact 344-line Hermitian spread Q^-(5,7) (hyperplane x0=3*x4, 105 matchings/line, 472 deg-1 stubs closed by 236 exact intra-line matching edges; zero SAT needed, 1.99s local-search clique).",
+  "explicit_C11_witness": [
+    1361,
+    32293,
+    2702,
+    22208,
+    1698,
+    22209,
+    13099,
+    30284,
+    18088,
+    25222,
+    4986
+  ],
+  "verification": "Dual C++20/Python + standalone zero-shared-code pure-C99 OpenMP all-39157-vertices exact-girth BFS PASS (simple, connected, exact 8-regular, exact girth == 11) + NetworkX sparse6 round-trip PASS",
+  "edges_sha256": "1162be758a6e4d0ed6e0fbe3aa469fa050af5e2502eb64d0cd6f6642465870eb",
+  "sparse6_sha256": "47688365523c19e718588dc015ceb6b74adbb851d9decd2213821dce43e5436e",
+  "files": {
+    "sparse6": "WORLD_RECORD_reg_cage_k8_g11_n39157_beats_39177.s6",
+    "edges_gz": "WORLD_RECORD_reg_cage_k8_g11_n39157_beats_39177.edges.txt.gz"
+  },
+  "timestamp_utc": "2026-12-27T02:14:51Z"
+}

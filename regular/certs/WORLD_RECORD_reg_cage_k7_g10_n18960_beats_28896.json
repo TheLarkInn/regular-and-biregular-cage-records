@@ -1,0 +1,32 @@
+{
+  "record": "n(7, 10) <= 18960",
+  "k": 7,
+  "g": 10,
+  "order": 18960,
+  "num_edges": 66360,
+  "bipartite": true,
+  "previous_best_published": 30940,
+  "delta_vs_q26": -11980,
+  "previous_reference": "Beats our Turn-94 record n(7,10)<=28,896 by -9,936 vertices and Quantavane (Nov 15, 2026) n(7,10)<=30,940 by -11,980 vertices (-38.7% reduction!; live HoG (7,10) cell blank)",
+  "construction": "Bipartite Cayley graph BipCay(SL(2,5) x C_79; {(a_i, c_i)}_{i=0..6}) (order 2*120*79=18,960, exact 7-regular, bipartite, exact girth 10) discovered via our 2-Phase Balanced-Free W(S_a) Decomposition (|W(S_a)|=1,241 non-zero exponent vectors in SL(2,5)) + O(|W|) exact v_bad-histogram solver over Z_79 (evaluates all 79 values of c_j simultaneously in 2us; zero BFS during Phase 2!). Also verified intermediate records 25,560 (A_5xC_213), 25,440 (SL(2,5)xC_106), 25,200 (A_6xC_35), and 21,360 (SL(2,5)xC_89).",
+  "explicit_C10_witness": [
+    0,
+    18724,
+    107,
+    9587,
+    2360,
+    10165,
+    4676,
+    15611,
+    2290,
+    9480
+  ],
+  "verification": "Dual C++20/Python + standalone zero-shared-code pure-C99 OpenMP all-18,960-vertices exact-girth BFS PASS (simple, connected, bipartite, exact 7-regular, exact girth == 10) + NetworkX sparse6 round-trip PASS",
+  "edges_sha256": "803926c78deb482db7573cd67dc859334abf026242bf78173d62a43d47319591",
+  "sparse6_sha256": "cf8da64ceb5811ef76d180e3b54862a095396c4dd19842a5c5ae502720881ff3",
+  "files": {
+    "sparse6": "WORLD_RECORD_reg_cage_k7_g10_n18960_beats_28896.s6",
+    "edges_gz": "WORLD_RECORD_reg_cage_k7_g10_n18960_beats_28896.edges.txt.gz"
+  },
+  "timestamp_utc": "2026-12-27T03:47:01Z"
+}

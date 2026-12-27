@@ -1,0 +1,41 @@
+{
+  "record_type": "classical_regular_cage",
+  "k": 14,
+  "g": 10,
+  "n": 793420,
+  "num_edges": 5553940,
+  "previous_record": 793478,
+  "previous_record_source": "leapsinbounds.org (Romio Gemeda / Opus 5.6, Dec 26 2026, Z_157 quotient 70 orbits = 10,990 excised from H(13))",
+  "delta_vs_previous": -58,
+  "parent_graph": "Split Cayley generalized hexagon H(13) (804,468 vertices, 14-regular, girth 12)",
+  "excised_lines": 11048,
+  "method": "2-Phase Hypergraph 2-for-1 Giant Partial Spread (|S|=13,638) + c1-Filtered Reversible UNDO1-ADD2 One-Side 0-Chord-Deg Excision (+170 2-for-1 gains, 140s on taskset -c 200-207) using Zero-Sequential-Check Corollary",
+  "verification": {
+    "verifier": "pure_c99_l2bitset_g10_verifier (zero-shared-code standalone C99 OpenMP all-793,420-vertices exact BFS, cross-validated on n(10,10)=129,780 and exact C9 negative injection)",
+    "status": "PURE_C99_L2BITSET_VERIFY_PASS",
+    "elapsed_sec": 1156.92,
+    "simple": true,
+    "exact_regular": 14,
+    "connected": "793420/793420",
+    "exact_girth": 10,
+    "verified_c10_witness": [
+      18934,
+      467783,
+      13,
+      467614,
+      0,
+      2,
+      467642,
+      257394,
+      482357,
+      163196
+    ]
+  },
+  "artifacts": {
+    "sparse6": "WORLD_RECORD_reg_cage_k14_g10_n793420_beats_793478.s6",
+    "sha256_sparse6": "7c61cf3ef94dab16f3e42c7b48c076037ae16386eb25ee2497a76f043c30f4e6",
+    "edges_gz": "WORLD_RECORD_reg_cage_k14_g10_n793420_beats_793478.edges.txt.gz",
+    "sha256_edges_gz": "1f76a84588c95bc138001e508ecb8a5946bff2e27ba59393e53ed5364dc33e66"
+  },
+  "timestamp_utc": "2026-12-27T08:49:53Z"
+}

@@ -1,0 +1,21 @@
+{
+  "problem": "Regular Cage n(15, 11) (LIVE Dec 27 2026 leapsinbounds.org)",
+  "k": 15,
+  "g": 11,
+  "q": 16,
+  "base_geometry": "Exact ABH2010 Thm 4 graph G_{15,12} in H(16) on Q(6,16) (1,958,400v, 100% exact 15-reg, girth 12) with optimal torus subgroup of order 15 < T_225 < G_2(16)",
+  "base_order": 1958400,
+  "deleted_edge_orbits": 2,
+  "deleted_vertices": 60,
+  "group_order": 15,
+  "new_upper_bound": 1958340,
+  "prev_live_dec27_2026_ub": 1958398,
+  "improvement_vertices": 58,
+  "method": "strike_g15_12_g11_opt (all_far_d4 prefilter + optimal torus subgroup ord=15 exact compute_g11 edge-orbit excision!)",
+  "zero_trust_exact_local_to_global_verify": "100% of all 1958340 surviving vertices exact 15-reg & simple; ALL 28 newly added base chord endpoints verified girth >= 11 (max_check=10; 100% global proof since G_{15,12} subset H(16) has girth 12!) + explicit witness_g=11",
+  "excision_ops_spec": [
+    "937461 996125 993754 995810 993905 995014 994310 994489 994564 996425 995119 995375 995720 996860 996590 996995 20781 615819 99826 783140 180679 483478 213407 255850 357941 809339 400384 566588 532707 881614",
+    "937941 994615 993745 993954 994269 996549 994450 995140 995005 996984 995739 996174 995364 996474 995769 996879 482733 19302 568583 252945 533336 707739 808944 781391 181964 882597 102489 359182 211876 400251"
+  ],
+  "timestamp": "2026-12-27T12:52:06Z"
+}

@@ -1,0 +1,38 @@
+{
+  "record_type": "classical_regular_cage",
+  "k": 20,
+  "g": 11,
+  "n": 5227070,
+  "num_edges": 52270700,
+  "previous_live_leapsinbounds": 5227301,
+  "previous_live_ref": "Minfeng Zhu / Codex, leapsinbounds.org cage-20-11-upper-5227301 (2026-12-26, 19 lines); also beats formal search internal 5,227,075 (245 lines)",
+  "delta_vs_live": -231,
+  "parent_graph": "Split Cayley generalized hexagon H(19) (5,227,320 vertices, 20-regular, girth 12)",
+  "excised_lines": 250,
+  "method": "Exact 3-class disjoint periodic difference partition on Hermitian spread Q^-(5,19) (L=6,860, Z_20 coords with 0/47,052,740 bad pairs): P=10 [1,2,3,4,5] (133 lines) + P=5 [6,8,10] (65 lines) + P=4 [7,9] (52 lines) via BLS-DLS Max-Clique Solver",
+  "verification": {
+    "status": "PURE_C99_G11_VERIFY_PASS (144.45s, simple, exact 20-regular, connected 5227070/5227070, base H(19)\\chords verified bipartite, exact depth-5 girth>=11 from ALL 5,000 endpoints of all 2,500 new chords + verified C11)",
+    "exact_girth": 11,
+    "verified_c11_witness": [
+      192845,
+      2762140,
+      76526,
+      2762157,
+      707036,
+      216798,
+      4470922,
+      1753640,
+      2886808,
+      859848,
+      2635772
+    ],
+    "nauty_sparse6_roundtrip": "EXACT_C99_S6_ROUNDTRIP_PASS"
+  },
+  "artifacts": {
+    "sparse6": "WORLD_RECORD_reg_cage_k20_g11_n5227070_beats_5227301.s6",
+    "sha256_sparse6": "2d030e804aa038abd6d3a4fa484913c258c93d5e67516b8ce51fa872aca6655f",
+    "edges_gz": "WORLD_RECORD_reg_cage_k20_g11_n5227070_beats_5227301.edges.txt.gz",
+    "sha256_edges_gz": "409cca346275657c18c8508d236df4735c18ec8556e83fd296b2cc5c3690fd2f"
+  },
+  "timestamp_utc": "2026-12-27T12:42:09Z"
+}

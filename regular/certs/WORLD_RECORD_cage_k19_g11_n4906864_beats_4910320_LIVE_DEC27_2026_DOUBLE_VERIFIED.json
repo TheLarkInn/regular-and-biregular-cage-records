@@ -1,0 +1,30 @@
+{
+  "problem": "Regular Cage n(19, 11) (LIVE Dec 27 2026 leapsinbounds.org)",
+  "k": 19,
+  "g": 11,
+  "q": 19,
+  "base_geometry": "Hashimoto H_1(19) on Q(6, 19): a^2+be+cf+dg=0, S={e=0,f=a}, H={a+c+2f=0}",
+  "base_order": 4910322,
+  "deleted_vertices": 3458,
+  "deleted_breakdown": {
+    "L1_pts_on_c": 19,
+    "L2_lines": 361,
+    "L3_expanded_9_branches": 3078
+  },
+  "center_line_c": [
+    "(0, 1, 0, 0, 0, 0, 2)",
+    "(1, 0, 2, 0, 0, 9, 0)"
+  ],
+  "long_root_elation_Z": "Siegel transvection Z(x) = x + B_Q(x, (1, 0, 2, 0, 0, 9, 0))*(0, 1, 0, 0, 0, 0, 2) - B_Q(x, (0, 1, 0, 0, 0, 0, 2))*(1, 0, 2, 0, 0, 9, 0) mod 19 (exact order-19 elation of G_2(19) fixing B_3(c))",
+  "branch_pairing_rule": "Expanded branches bi in 0..8 use d = bi+1 in 1..9: pair {Z^{(2s-1)d}(r_w), Z^{2sd}(r_w)} for s=1..9 on 18 surviving lines; unexpanded branches 9..18 pair 18 surviving points on each depth-2 line arbitrarily (dist >= 5 to L3 boundary, dist >= 6 to L2 boundary)",
+  "new_upper_bound": 4906864,
+  "prev_live_dec27_2026_ub": 4910320,
+  "improvement_vertices": 3456,
+  "zero_trust_pg6_19_verify": {
+    "L1_L2_L3_exact_deg_19": "19 + 361 + 6498 PASS",
+    "Z_fixes_all_6498_L3_and_19_cycles_lines": "6498/6498 PASS",
+    "S4_boundary_lines_distinct": "116964/116964 PASS",
+    "direct_pg6_19_36_branch_pairs_Z_commutation_zero_clash": "36/36 PASS (0 10-cycles)"
+  },
+  "timestamp": "2026-12-27T05:33:46Z"
+}

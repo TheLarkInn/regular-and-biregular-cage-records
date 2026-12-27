@@ -1,0 +1,30 @@
+{
+  "record_type": "classical_regular_cage",
+  "k": 18,
+  "g": 10,
+  "n": 2986189,
+  "num_edges": 26875701,
+  "previous_live_leapsinbounds_dec26": 2989259,
+  "delta_vs_live_dec26_leapsinbounds": -3070,
+  "delta_vs_prev_best": -307,
+  "parent_graph": "H(17) (3,017,196v, SL(3,17) Z_307)",
+  "free_automorphism_group": "Z_307",
+  "excised_orbits": 101,
+  "excised_vertices": 31007,
+  "method": "Long-Basin (hop_thresh=4000, 2..4-drop) Basin-Hopping 1,500x Exact 9-Cycle Chord-Triangle Theorem on H(17)/Z_307 + Tabu O(1) who_xor UNDO1-ADD2 & UNDO2-ADD3",
+  "verification": {
+    "status": "PURE_C99_AUT_VERIFY_PASS (100% of 26,875,701 edges Z_307 verified + ALL 9,727 orbit reps girth>=10 + verified C10)",
+    "simple": true,
+    "exact_regular": 18,
+    "connected": "2986189/2986189",
+    "exact_girth": 10,
+    "nauty_sparse6_roundtrip": "EXACT_C99_S6_ROUNDTRIP_PASS"
+  },
+  "artifacts": {
+    "sparse6": "WORLD_RECORD_reg_cage_k18_g10_n2986189_beats_2986496.s6",
+    "sha256_sparse6": "aec50bca9bb5875d0e81419884a3a029107bf01c93d110468d98a8a9f3e8b91f",
+    "edges_gz": "WORLD_RECORD_reg_cage_k18_g10_n2986189_beats_2986496.edges.txt.gz",
+    "sha256_edges_gz": "ec556a29920500ccca0e51c101aac4240205daa5a254a86fa5aa96e577feee4b"
+  },
+  "timestamp_utc": "2026-12-27T13:00:59Z"
+}
